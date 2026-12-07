@@ -560,7 +560,7 @@ services:
       - plurione_network
 
   redis:
-    image: redis:7-alpine@sha256:ff02b58f971e7d7d156a1267e283fcbbeee91773b6aa36c49dac28ecfe28eadf
+    image: redis:7-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
     container_name: plurione_leadscoring_redis
     restart: unless-stopped
     # Solo lleva contadores de limitacion de tasa: son datos derivados y efimeros, y
